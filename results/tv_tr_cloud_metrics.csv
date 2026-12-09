@@ -1,0 +1,6 @@
+Method,Family,Spatial_Regularization,RMSE,MAE,PSNR_dB,Unphysical_Pixels,Mean_Gradient,Runtime_s
+TR-ALS,Tensor Ring,None (Tikhonov),0.76604,0.53081,2.32,2143,0.3131,0.16
+TR-WOPT,Tensor Ring,None (L2 Core),0.33710,0.24370,9.44,1002,0.1251,4.99
+TV-TR (Proposed),Tensor Ring,2D Total Variation,0.20979,0.16760,13.56,0,0.0271,0.79
+TT-WOPT,Tensor Train,None (L2 Core),0.46969,0.31101,6.56,945,0.0861,9.45
+TV-TT (Proposed),Tensor Train,2D Total Variation,0.24528,0.18996,12.21,62,0.0318,5.73
