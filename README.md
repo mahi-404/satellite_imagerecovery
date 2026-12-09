@@ -38,10 +38,31 @@ Under a **30% contiguous cloud occlusion** scenario on Sentinel-2 imagery, **TV-
 
 ---
 
+## Interactive Web App & Deployment
+
+An interactive, user-friendly **Streamlit** web application ([`app.py`](app.py)) is included so anyone can test cloud removal in a browser on the bundled Sentinel-2 imagery or their own uploaded PNG/JPG images.
+
+### Run Locally
+
+```bash
+streamlit run app.py
+```
+
+### Deploy Live on Streamlit Community Cloud (Free)
+
+1. Sign in to [share.streamlit.io](https://share.streamlit.io/) with GitHub.
+2. Click **Create app** → **Deploy a public app from GitHub**.
+3. Select repository `mahi-404/satellite_imagerecovery`, branch `main`, and main file path `app.py`.
+4. Click **Deploy** — Streamlit Cloud installs `requirements.txt` and launches the live interactive lab automatically.
+
+---
+
 ## Repository Structure
 
 ```text
 .
+├── app.py                                 # Interactive Streamlit Web App
+├── .streamlit/config.toml                 # Streamlit theme & server configuration
 ├── README.md                              # Project documentation and benchmark summary
 ├── LICENSE                                # MIT License
 ├── requirements.txt                       # Python dependencies
